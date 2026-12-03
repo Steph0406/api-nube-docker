@@ -24,7 +24,8 @@ app.get('/api/saludo/:nombre', (req, res) => {
 app.get('/api/info', (req, res) => {
   res.json({
     alumna: 'Stephanie Bayona Jimbo',
-    version: '2.0',
+    version: '3.0',
+    mensaje: 'Cambio realizado para prueba de despliegue automático',
     despliegue: 'Automático con GitHub Actions, Docker y AWS'
   });
 });
