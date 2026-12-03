@@ -20,6 +20,15 @@ app.get('/api/saludo/:nombre', (req, res) => {
   });
 });
 
+// Endpoint 3: información del despliegue
+app.get('/api/info', (req, res) => {
+  res.json({
+    alumna: 'Stephanie Bayona Jimbo',
+    version: '2.0',
+    despliegue: 'Automático con GitHub Actions, Docker y AWS'
+  });
+});
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });
